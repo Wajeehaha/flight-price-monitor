@@ -23,7 +23,7 @@ An automated flight price monitoring system that searches for flight deals and s
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/flight-price-monitor.git
+   git clone https://github.com/Wajeehaha/flight-price-monitor.git
    cd flight-price-monitor
    ```
 
