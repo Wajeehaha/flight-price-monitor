@@ -1,0 +1,16 @@
+email:
+  recipient: urusman543@gmail.com
+  subject_prefix: "\U0001F514 Flight Alert"
+flight_search:
+  adults: 1
+  departure_date: '2025-09-20'
+  destination: KHI
+  max_results: 50
+  origin: LHE
+  price_threshold: 1000
+logging:
+  file: logs/flight_monitor.log
+  level: INFO
+scheduler:
+  interval_minutes: 30
+  max_retries: 3
